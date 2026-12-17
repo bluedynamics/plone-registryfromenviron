@@ -2,6 +2,8 @@
 
 ## 2.0.2 (unreleased)
 
+- The README and the package description carry the product name Cloudbrine Deployment Config.
+  The package name stays `plone.registryfromenviron`.
 - Declare `six` in the test extra; `lineage.registry` needs it.
 
 ## 2.0.1 (2026-10-30)

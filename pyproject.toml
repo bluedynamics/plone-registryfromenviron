@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "plone.registryfromenviron"
 dynamic = ["version"]
-description = "Override plone.registry values from environment variables"
+description = "Cloudbrine Deployment Config: Override plone.registry values from environment variables"
 readme = "README.md"
 license = "GPL-2.0-only"
 requires-python = ">=3.12"
