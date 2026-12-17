@@ -38,6 +38,7 @@ target = "plone"
 [project.optional-dependencies]
 test = [
     "lineage.registry",
+    "six",
     "pytest",
     "pytest-cov",
 ]

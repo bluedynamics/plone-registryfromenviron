@@ -1,5 +1,9 @@
 # Changes
 
+## 2.0.2 (unreleased)
+
+- Declare `six` in the test extra; `lineage.registry` needs it.
+
 ## 2.0.1 (2026-10-30)
 
 - Bump `hynek/build-and-inspect-python-package` from v2 to v3.0.1 in the
