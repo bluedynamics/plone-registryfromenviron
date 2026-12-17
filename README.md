@@ -1,5 +1,7 @@
 # plone.registryfromenviron
 
+**Cloudbrine Deployment Config**, part of [Cloudbrine](https://cloudbrine.org/)
+
 Override `plone.registry` values from environment variables.
 
 Plone stores configuration in a persistent registry inside ZODB.
